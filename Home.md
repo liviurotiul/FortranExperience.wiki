@@ -4,3 +4,6 @@ A good video to start the journey with
 
 https://www.youtube.com/watch?v=__2UgFNYgf8
 
+Constructors
+
+http://www.lahey.com/docs/lfenthelp/NLMOvElConstructors.htm
